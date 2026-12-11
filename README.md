@@ -112,7 +112,7 @@ smart-expense-classifier/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/smart-expense-classifier.git
+git clone https://github.com/Tejashwini_jambalagi22/smart-expense-classifier.git
 ```
 
 ### 2. Navigate to the Project Directory
