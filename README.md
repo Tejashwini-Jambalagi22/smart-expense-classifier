@@ -184,7 +184,7 @@ http://127.0.0.1:5000/
 
 ## 👩‍💻 Author
 
-**Tejashwini Jambalagi**
+**Tejashwini Jambalagi*
 
 - LinkedIn: (https://linkedin.com/in/tejashwini-kallappa-jambalagi)
 - Email: tejashwinijambalagi@gmail.com
